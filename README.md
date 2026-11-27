@@ -1,21 +1,13 @@
-# Langchor v1.5
+# Langchor website — versió 1.6
 
-Actualització incremental de la versió 1.4, centrada en la interfície catalana.
+Web interactiva d'ancoratge lingüístic en català, castellà i anglès. La versió 1.6 parteix de la 1.5 i introdueix una revisió lingüística de la interfície catalana, sense canviar les fórmules matemàtiques ni els algoritmes del simulador.
 
-## Canvis
-- Revisió del concepte i del text introductori.
-- Traducció d’etiquetes pendents del simulador, l’experiència conversacional i el diagrama de consciència lingüística.
-- Explicació del criteri principal de tres coincidències i de l’anàlisi de sensibilitat amb dues coincidències.
-- Llegenda sobre p i la interpretació de la corba B.
-- Correcció de textos de reflexió, separació de referències, mida dels controls de veu i suavització del fons del logotip.
-- Conservació de la resta del codi i funcionalitats de v1.4.
+## Publicació a GitHub Pages
 
-## Actualitzar GitHub Pages sense terminal
-1. Aneu a https://github.com/langchor/langchor
-2. Obriu `index.html` i cliqueu la icona del llapis (Edit).
-3. Substituïu-ne tot el contingut pel contingut de l'`index.html` d'aquest ZIP.
-4. Feu clic a **Commit changes**.
-5. Obriu https://langchor.github.io/langchor/ després d'uns minuts i forceu la recàrrega amb Ctrl+F5.
+1. Obriu el repositori https://github.com/langchor/langchor
+2. Obriu `index.html` i seleccioneu l'edició del fitxer.
+3. Substituïu el contingut pel d'aquest `index.html` i confirmeu els canvis (commit).
+4. Afegiu o actualitzeu també `README.md` i `ESTAT_PROJECTE.md` si voleu mantenir la documentació al repositori.
+5. Consulteu https://langchor.github.io/langchor/ després de la publicació.
 
-## Validació
-S'ha comprovat la sintaxi dels scripts i la integritat del ZIP. La verificació manual de reconeixement de veu, so i visualització en navegador real continua pendent.
+GitHub manté l'historial dels commits. Per reprendre el projecte, consulteu `ESTAT_PROJECTE.md`.
